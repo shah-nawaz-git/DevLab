@@ -1,7 +1,11 @@
 <h1 align="center">DevLab - Self-Hosted Development Environment</h1>
 
 <p align="center">
-  A personal cloud infrastructure project that recreates a small-team development platform using Linux, Gitea, Nginx, Flask, Netdata, DNS, TLS, firewalling, and automated backups.
+  A team cloud infrastructure project that recreates a small-team development platform using Linux, Gitea, Nginx, Flask, Netdata, DNS, TLS, firewalling, and automated backups.
+</p>
+
+<p align="center">
+  Built by <a href="https://github.com/Rekh-225">Rehan Khaliq</a> and <a href="https://github.com/shah-nawaz-git">Shah Nawaz</a>
 </p>
 
 <div align="center">
@@ -28,7 +32,7 @@
   - [Installation / Getting Started](#installation--getting-started)
   - [Usage](#usage)
 - [Project Origin & Notes](#project-origin--notes)
-- [Author](#author)
+- [Authors](#authors)
 - [License](#license)
 
 ---
@@ -39,7 +43,7 @@ DevLab is a self-hosted development environment built on an Ubuntu Server VM in 
 
 The environment is intentionally built from standard Linux services rather than a single bundled platform. This made the project useful for practicing server administration, service hardening, reverse proxy configuration, systemd services, firewall rules, DNS records, and backup automation.
 
-> **Note:** This is a personal portfolio project. The live VM deployed for my own use is usually powered off to save costs and only turned on for demos or maintenance. However, the instructions and scripts provided in this repository can be used to replicate the exact same setup on your own infrastructure.
+> **Note:** This is a team portfolio project. The live VM we deployed is usually powered off to save costs and only turned on for demos or maintenance. However, the instructions and scripts provided in this repository can be used to replicate the exact same setup on your own infrastructure.
 
 ## What This Project Shows
 
@@ -172,7 +176,7 @@ Backups are handled with a small shell script using `rsync`. A root cron job run
 
 ## Replicating This Environment
 
-While my personal instance is kept offline to save resources, you can replicate this entire stack on your own server or VM. 
+While our instance is kept offline to save resources, you can replicate this entire stack on your own server or VM.
 
 ### Prerequisites
 
@@ -210,13 +214,14 @@ Once your environment is built, you can access the various services at your serv
 
 ## Project Origin & Notes
 
-This project began as a hands-on operating systems lab build and is now maintained as a personal infrastructure and DevOps portfolio project. The HTTPS setup uses a self-signed certificate because the deployment uses an IP-based demo environment rather than a registered domain. 
+This project began as a hands-on operating systems lab build and is now maintained as a team infrastructure and DevOps portfolio project. The HTTPS setup uses a self-signed certificate because the deployment uses an IP-based demo environment rather than a registered domain.
 
-## Author
+## Authors
 
-**Rekh-225**
-- GitHub: [@Rekh-225](https://github.com/Rekh-225)
-- LinkedIN: ([Rehan Khaliq](https://www.linkedin.com/in/khaliq-rehan/))
+| Name | GitHub | LinkedIn |
+| --- | --- | --- |
+| **Rehan Khaliq** | [@Rekh-225](https://github.com/Rekh-225) | [khaliq-rehan](https://www.linkedin.com/in/khaliq-rehan/) |
+| **Shah Nawaz** | [@shah-nawaz-git](https://github.com/shah-nawaz-git) | [nawazshahdev](https://www.linkedin.com/in/nawazshahdev) |
 
 ## License
 
